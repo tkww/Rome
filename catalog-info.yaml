@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Rome
+  annotations:
+    github.com/project-slug: tkww/Rome
+    contact/zone: data
+spec:
+  type: other
+  lifecycle: production
+  owner: data
